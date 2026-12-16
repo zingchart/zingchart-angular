@@ -14,19 +14,22 @@ jobs:
   publish:
     name: NPM Publish
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
     strategy:
       matrix:
-        node-version: [18.16]
+        node-version: [26]
 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v6
       - name: Use Node.js ${{ matrix.node-version }}
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v6
         with:
           node-version: ${{ matrix.node-version }}
           registry-url: https://registry.npmjs.org/
+      - name: Update npm for trusted publishing
+        run: npm install -g npm@latest
       - run: npm install
       - run: npm run build
       - run: npm run publish
-        env:
-          NODE_AUTH_TOKEN: ${{secrets.NPM_TOKEN}}
