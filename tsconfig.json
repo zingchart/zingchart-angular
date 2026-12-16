@@ -24,7 +24,7 @@
         "dist/zingchart-angular"
       ],
       "zingchart-angular/zingchart": [
-        "dist/zingchart-angular/zingchart"
+        "projects/zingchart-angular/src/zingchart.ts"
       ]
     }
   },
