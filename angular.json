@@ -52,14 +52,14 @@
         "serve": {
           "builder": "@angular-devkit/build-angular:dev-server",
           "options": {
-            "browserTarget": "zing-app:build"
+            "buildTarget": "zing-app:build"
           },
           "configurations": {
             "production": {
-              "browserTarget": "zing-app:build:production"
+              "buildTarget": "zing-app:build:production"
             },
             "development": {
-              "browserTarget": "zing-app:build:development"
+              "buildTarget": "zing-app:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -67,7 +67,7 @@
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "zing-app:build"
+            "buildTarget": "zing-app:build"
           }
         },
         "test": {
