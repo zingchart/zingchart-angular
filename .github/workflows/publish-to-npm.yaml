@@ -30,6 +30,7 @@ jobs:
           registry-url: https://registry.npmjs.org/
       - name: Update npm for trusted publishing
         run: npm install -g npm@latest
-      - run: npm install
+      # zingchart-constants is a github: dependency; newer npm blocks git deps by default
+      - run: npm install --allow-git=all
       - run: npm run build
       - run: npm run publish
