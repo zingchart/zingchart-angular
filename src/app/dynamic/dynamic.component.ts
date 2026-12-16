@@ -2,8 +2,9 @@ import { AfterContentInit, Component, OnDestroy } from "@angular/core";
 import ZingchartAngular from "zingchart-angular/zingchart";
 
 @Component({
-  selector: "app-dynamic",
-  templateUrl: "./dynamic.component.html",
+    selector: "app-dynamic",
+    templateUrl: "./dynamic.component.html",
+    standalone: false
 })
 export class DynamicComponent implements OnDestroy, AfterContentInit {
   interval: any;

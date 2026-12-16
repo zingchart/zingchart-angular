@@ -2,8 +2,9 @@ import { Component } from "@angular/core";
 import ZingchartAngular from "./index";
 
 @Component({
-  selector: "app-extend-tdf",
-  templateUrl: "./extendTdf.component.html",
+    selector: "app-extend-tdf",
+    templateUrl: "./extendTdf.component.html",
+    standalone: false
 })
 export class ExtendTdfComponent {
   config: ZingchartAngular.graphset = {

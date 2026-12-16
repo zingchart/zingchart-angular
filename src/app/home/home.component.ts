@@ -2,8 +2,9 @@ import { Component } from "@angular/core";
 import ZingchartAngular from "zingchart-angular/zingchart";
 
 @Component({
-  selector: "app-home",
-  templateUrl: "./home.component.html",
+    selector: "app-home",
+    templateUrl: "./home.component.html",
+    standalone: false
 })
 export class HomeComponent {
   config: ZingchartAngular.graphset = {

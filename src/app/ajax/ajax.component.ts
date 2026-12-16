@@ -13,8 +13,9 @@ zingchart.DEV.MEDIARULES = false;
 // zingchart.DEV.PLOTSTATS = false;
 
 @Component({
-  selector: "app-dynamic",
-  templateUrl: "./ajax.component.html",
+    selector: "app-dynamic",
+    templateUrl: "./ajax.component.html",
+    standalone: false
 })
 export class AjaxComponent implements AfterContentInit {
   series: ZingchartAngular.series[] = [];

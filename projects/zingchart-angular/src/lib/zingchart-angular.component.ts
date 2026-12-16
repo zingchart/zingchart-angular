@@ -22,10 +22,11 @@ const {
 } = constants;
 
 @Component({
-  selector: "zingchart-angular",
-  template: "",
-  host: { "[id]": "chartId" },
-  styles: [":host {display: block;}"],
+    selector: "zingchart-angular",
+    template: "",
+    host: { "[id]": "chartId" },
+    styles: [":host {display: block;}"],
+    standalone: false
 })
 export class ZingchartAngularComponent
   implements AfterViewInit, OnChanges, OnDestroy, OnInit

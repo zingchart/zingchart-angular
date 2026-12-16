@@ -8,8 +8,9 @@ import "zingchart/modules-es6/zingchart-maps.min.js";
 import "zingchart/modules-es6/zingchart-maps-usa.min.js";
 
 @Component({
-  selector: "app-module-chart",
-  templateUrl: "./moduleChart.component.html",
+    selector: "app-module-chart",
+    templateUrl: "./moduleChart.component.html",
+    standalone: false
 })
 export class ModuleChartComponent {
   config: ZingchartAngular.graphset = {

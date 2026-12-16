@@ -2,8 +2,9 @@ import { Component, ViewChild } from "@angular/core";
 import ZingchartAngular from "zingchart-angular/zingchart";
 
 @Component({
-  selector: "app-methods",
-  templateUrl: "./methods2.component.html",
+    selector: "app-methods",
+    templateUrl: "./methods2.component.html",
+    standalone: false
 })
 export class Methods2Component {
   @ViewChild("chart1") chart1: any;

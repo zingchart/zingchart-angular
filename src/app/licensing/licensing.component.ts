@@ -8,8 +8,9 @@ zingchart.LICENSE = ["your_zingchart_license_key"];
 zingchart.BUILDCODE = ["your_license_build_code"];
 
 @Component({
-  selector: "app-methods",
-  templateUrl: "./licensing.component.html",
+    selector: "app-methods",
+    templateUrl: "./licensing.component.html",
+    standalone: false
 })
 export class LicensingComponent {
   config: ZingchartAngular.graphset = {

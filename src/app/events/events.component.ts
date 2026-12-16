@@ -2,8 +2,9 @@ import { Component } from "@angular/core";
 import ZingchartAngular from "zingchart-angular/zingchart";
 
 @Component({
-  selector: "app-events",
-  templateUrl: "./events.component.html",
+    selector: "app-events",
+    templateUrl: "./events.component.html",
+    standalone: false
 })
 export class EventsComponent {
   config: ZingchartAngular.graphset = {

@@ -6,7 +6,7 @@ import { ZingchartAngularComponent } from "./zingchart-angular.component";
 import { ZingchartAngularModule } from "./zingchart-angular.module";
 
 @Component({
-  template: `
+    template: `
     <zingchart-angular
       #chart1
       [config]="config"
@@ -20,6 +20,7 @@ import { ZingchartAngularModule } from "./zingchart-angular.module";
       (node_click)="onNodeClick($event)"
     ></zingchart-angular>
   `,
+    standalone: false
 })
 class HostComponent {
   @ViewChild("chart1") chart1: any;
