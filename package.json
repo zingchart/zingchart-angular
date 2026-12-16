@@ -11,7 +11,9 @@
     "publish": "cd dist/zingchart-angular && npm publish --access public",
     "publish:tag": "cd dist/zingchart-angular && npm publish --tag beta --access public",
     "publish:test": "cd dist/zingchart-angular && npm publish --dry-run",
-    "lint": "ng lint"
+    "lint": "ng lint",
+    "test:e2e": "playwright test",
+    "test:e2e:update": "playwright test --update-snapshots"
   },
   "private": true,
   "dependencies": {
@@ -38,6 +40,7 @@
     "@angular-eslint/template-parser": "^16.1.1",
     "@angular/cli": "~16.2.0",
     "@angular/compiler-cli": "^16.2.1",
+    "@playwright/test": "^1.66.0",
     "@types/jasmine": "~4.3.5",
     "@typescript-eslint/eslint-plugin": "5.62.0",
     "@typescript-eslint/parser": "5.62.0",
